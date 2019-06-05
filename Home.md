@@ -5,7 +5,7 @@ This page is an overview of how we will use github as an agile development tool,
 # Scrum & Agile
 
 ## Sprint (_Project_)
-We have a sprint board with all the columns below. Each sprint is set to a certain amount of time (A week or 2 weeks) at the beginning of each sprint we look at the backlog and determine how many stories we want to work on and finish during the sprint. Update the Project description with the length of the sprint and the goal of the sprint. During the sprint we have daily meetings to discuss what we each have worked on, what each of us are committing to finishing that day and if something is stopping/blocking us from finishing a story. At the end of each sprint we go over all the stories completed during the sprint and we do backlog refinement. 
+We have a sprint board with all the columns below. Each sprint is set to a certain amount of time (A week or 2 weeks) at the beginning of each sprint we look at the backlog and determine how many stories we want to work on and finish during the sprint. Update the Project description and note at the top of To Do with the length of the sprint and the goal of the sprint. During the sprint we have daily meetings to discuss what we each have worked on, what each of us are committing to finishing that day and if something is stopping/blocking us from finishing a story. At the end of each sprint we go over all the stories completed during the sprint and we do backlog refinement. 
 
 ### Backlog 
 The backlog contains all the user stories identified by the team
