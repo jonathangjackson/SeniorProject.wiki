@@ -42,12 +42,12 @@ A theme describes what the user story falls under. Each user story will have a t
 ### Description
 Added to each story
 
-### Acceptance Criteria
+**Acceptance Criteria**
 Each theme has it's own acceptance crietera to follow, copy and paste it into the description
 * DEV: 
 * ANI: 
 
-### Notes
+**Notes**
 Any notes on the story. Ex. Notes made during backlog refinement, how to find the feature. 
 
 ### Examples 
