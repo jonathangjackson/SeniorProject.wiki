@@ -63,7 +63,7 @@ This is done at the start of every sprint, we get together and look at the backl
 This is a meeting that happens at the start of every day where we each take turns saying what we have done, what we are going to do that day and if something/someone is blocking us from something. 
 
 ### Showing what we completed
-Go through each of the stories completed during the sprint and show what was completed to the group. 
+Go through each of the stories completed during the sprint and show what was completed to the group. Find these in the milestone tab. If all issues are done then close the milestone after 
 
 ### Backlog refinement 
 We go through the tasks in the backlog and add notes and descriptions, we can also add new issues and order the backlog in priority. This is done at the end of a sprint. 
