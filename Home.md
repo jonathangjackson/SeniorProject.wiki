@@ -11,7 +11,7 @@ We have a sprint board with all the columns below. Each sprint is set to a certa
 The backlog contains all the user stories identified by the team
 
 ### To Do
-This column represents all the stories brought into the sprint during sprint planning
+This column represents all the stories brought into the sprint during sprint planning. When a story is added to "To Do" assign the milestone for the current sprint
 
 ### In Progress
 This column represents all the stories being worked on. To work on a story assign yourself, and bring it into this column from To Do.
