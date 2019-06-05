@@ -69,7 +69,7 @@ Go through each of the stories completed during the sprint and show what was com
 We go through the tasks in the backlog and add notes and descriptions, we can also add new issues and order the backlog in priority. This is done at the end of a sprint. 
 
 
-## Bug Reportting
+# Bug Reportting
 To report a bug create an issue with the Bug tag and write in the description:
 1. The description of the bug including the branch version you are using; and if using a different version of unity note it here
 2. How to reproduce the bug
@@ -94,3 +94,9 @@ Should be able to use the controls while in the cabin
 
 **Evidence**
 _picture_
+
+# Documentation
+We can either use these wikis for documentation or a google doc and link it here
+
+# Communication
+Discord link here? Or Slack? 
