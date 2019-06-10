@@ -1,11 +1,22 @@
 Welcome to the SeniorProject wiki!
 
-This page is an overview of how we will use github as an agile development tool, source control tool, bug reporting and documentation tool
+This page is an overview of how we will use github as: an agile development tool, source control tool, bug reporting and documentation tool
 
 # Scrum & Agile
+Agile software development is an approach to software development under which requirements and solutions evolve through the collaborative effort of self-organizing and cross-functional teams and their customer(s)/end user(s).
+
+Scrum is used to organize this development process. Scrum has many aspects to it and is outlined below. 
 
 ## Sprint (_Project_)
-We have a sprint board with all the columns below. Each sprint is set to a certain amount of time (A week or 2 weeks) at the beginning of each sprint we look at the backlog and determine how many stories we want to work on and finish during the sprint. Update the Project description and note at the top of To Do with the length of the sprint and the goal of the sprint. During the sprint we have daily meetings to discuss what we each have worked on, what each of us are committing to finishing that day and if something is stopping/blocking us from finishing a story. At the end of each sprint we go over all the stories completed during the sprint and we do backlog refinement. 
+We have a sprint board with all the columns below. Each sprint is constrained to a certain amount of time (A week or 2 weeks) at the beginning of each sprint we look at the backlog and determine how many stories we want to work on and finish during the sprint. 
+Process:
+Update the Project description and note at the top of To Do with the length of the sprint and the goal of the sprint. During the sprint we have daily meetings to discuss what we each have worked on, what each of us are committing to finishing that day and if something is stopping/blocking us from finishing a story. At the end of each sprint we go over all the stories completed during the sprint and we do backlog refinement. 
+
+## Stories (_Issues_)
+These are used to breakdown items what we want to put into the game by framing them in terms of a user.
+
+### Who is a user?
+A user can be any stakeholder in the game: So they could be a developer, animator, professor, player. 
 
 ### Backlog 
 The backlog contains all the user stories identified by the team
@@ -22,11 +33,6 @@ If a story needs to be reviewed before it can be moved to done then move it from
 ### Done
 This column represents the stories completed during a sprint. At the end of every sprint this column will be archived. 
 
-## Stories (_Issues_)
-These are used to breakdown items what we want to put into the game by framing them in terms of a user.
-
-### Who is a user?
-A user can be any stakeholder in the game: So they could be a developer, animator, professor, player. 
 
 ### How to format a user story
 1. Write the title "As a __ I wnat to __ in order to __"
