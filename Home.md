@@ -14,35 +14,11 @@ The sprint is organized on a sprint board. For us we will use the kanban board b
 
 At the end of a sprint we demo the work done and discuss what we are going to work on the next sprint. 
 
-### Sprint Board
-
-**TO DO**
-**IN PROGRESS**
-**REVIEW**
-**DONE**
-Process:
-Update the Project description and note at the top of To Do with the length of the sprint and the goal of the sprint. During the sprint we have daily meetings to discuss what we each have worked on, what each of us are committing to finishing that day and if something is stopping/blocking us from finishing a story. At the end of each sprint we go over all the stories completed during the sprint and we do backlog refinement. 
-
 ## Stories (_Issues_)
-These are used to breakdown items what we want to put into the game by framing them in terms of a user.
+These are used to breakdown items what we want to put into the game by framing them in terms of a user. For us a story will be an issue created in Github. Each issue will have a label(Theme) attached to it that represents an aspect of development. Each issue will also have a description outlining what needs to be done. 
 
 ### Who is a user?
-A user can be any stakeholder in the game: So they could be a developer, animator, professor, player. 
-
-### Backlog 
-The backlog contains all the user stories identified by the team
-
-### To Do
-This column represents all the stories brought into the sprint during sprint planning. When a story is added to "To Do" assign the milestone for the current sprint
-
-### In Progress
-This column represents all the stories being worked on. To work on a story assign yourself, and bring it into this column from To Do.
-
-### Review
-If a story needs to be reviewed before it can be moved to done then move it from In Progress to this column unassign yourself and post in the Review chat in discord that that story needs to be reviewed. If after review there needs to be more work move it back into in progress assign it to the original person and let them know review was done and changes are required. 
-
-### Done
-This column represents the stories completed during a sprint. At the end of every sprint this column will be archived. 
+A user can be any stakeholder related to our project: So they could be a developer, animator, professor, player. 
 
 
 ### How to format a user story
@@ -70,6 +46,25 @@ Any notes on the story. Ex. Notes made during backlog refinement, how to find th
 ### Examples 
 A story is used to describe the issue. So for instance we need to create a main character and that character needs to be modelled, animated and textured. So we would identify that as a large user story: "As a player I want to be able to see my character so I can play the game." then we would breakdown the larger user story into 3 smaller user stories.
 
+## Sprint Board
+**BACKLOG**
+The backlog contains all the user stories identified by the team
+
+**TO DO**
+This column represents all the stories brought into the sprint during sprint planning. When a story is added to "To Do" assign the milestone for the current sprint
+
+**IN PROGRESS**
+This column represents all the stories being worked on. To work on a story assign yourself, and bring it into this column from To Do.
+
+**REVIEW**
+If a story needs to be reviewed before it can be moved to done then move it from In Progress to this column unassign yourself and post in the Review chat in discord that that story needs to be reviewed. If after review there needs to be more work move it back into in progress assign it to the original person and let them know review was done and changes are required. 
+
+**DONE**
+This column represents the stories completed during a sprint. At the end of every sprint this column will be archived.
+ 
+Process:
+Update the Project description and note at the top of To Do with the length of the sprint and the goal of the sprint. During the sprint we have daily meetings to discuss what we each have worked on, what each of us are committing to finishing that day and if something is stopping/blocking us from finishing a story. At the end of each sprint we go over all the stories completed during the sprint and we do backlog refinement. 
+
 ## Meetings
 These are the types of meetings involved with scrum. We can change and edit these as necesary 
 
@@ -79,7 +74,7 @@ This is done at the start of every sprint, we get together and look at the backl
 ### Daily Standup
 This is a meeting that happens at the start of every day where we each take turns saying what we have done, what we are going to do that day and if something/someone is blocking us from something. 
 
-### Showing what we completed
+### Demo
 Go through each of the stories completed during the sprint and show what was completed to the group. Find these in the milestone tab. If all issues are done then close the milestone after 
 
 ### Backlog refinement 
