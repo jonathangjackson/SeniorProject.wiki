@@ -8,7 +8,7 @@ Agile software development is an approach to software development under which re
 Scrum is used to organize this development process. Scrum has many aspects to it, and they are outlined below. 
 
 ## Sprint (_Project_)
-A sprint is a period, usually a week or 2, where the team commits to finishing a certain amount of work. By the end of the sprint the team will have a collection of work. 
+A sprint is a period of time, usually a week or 2, where the team commits to finishing a certain amount of work. By the end of the sprint the team will have a collection of work. 
 
 The sprint is organized on a sprint board. For us we will use the Kanban board built into GitHub. This board is organized at the beginning of the sprint and updates through the sprint showing what we need to do, what we are working on and what has been completed.
 
