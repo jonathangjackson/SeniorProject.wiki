@@ -72,7 +72,6 @@ a.	Change stories if necessary
 b.	Add stories if necessary 
 3.	Create a Milestone “Sprint N” N = current sprint + 1
 4.	Change project description
-5.	Change Note at the top of “To Do” column 
 6.	Sprint Planning Meeting
 a.	Pull in backlog items into the new sprint 
 b.	Assign “In Progress” stories to the new sprint
