@@ -70,8 +70,7 @@ c.	Close current sprint “Sprint N” milestone
 2.	Backlog Refinement
 a.	Change stories if necessary
 b.	Add stories if necessary 
-3.	Create a Milestone “Sprint N” N = current sprint + 1
-4.	Change project description
+3.	Create a Milestone “Sprint N” N = current sprint + 1. Add description with goal
 6.	Sprint Planning Meeting
 a.	Pull in backlog items into the new sprint 
 b.	Assign “In Progress” stories to the new sprint
