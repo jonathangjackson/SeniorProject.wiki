@@ -121,5 +121,14 @@ _picture_
 # Documentation
 We can either use these wikis for documentation or a google doc and link it here
 
+# Naming Conventions
+1. Use camel case ex. thisIsAnExample.png. 
+2. When working outside of the main unity file add your initials to the file name ex. characterModel_JJ.obj. 
+3. All files in the main Unity project should specify if it's a global or level specific asset ex. playerMovementScript_global.js. overheadLight_levelOne.png. 
+
+# File Structure 
+The main Unity project folder is called "Station 6". Only finished work can be moved into the project.
+The work in progress files go in the relevant folder under "Work in Progress"
+
 # Communication
 Discord link here? Or Slack?
