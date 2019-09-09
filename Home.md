@@ -83,11 +83,11 @@ These are the types of meetings involved with scrum. We can change and edit thes
 ### Sprint Planning
 This is done at the start of every sprint; we get together and look at the backlog and determine what stories to bring into our new sprint. _We can also do estimation here_. We also define a goal for the sprint. 
 
-### Daily Stand-up
-This is a meeting that happens at the start of every day where we each take turns saying what we have done, what we are going to do that day and if something/someone is blocking us from something. 
+### Stand-up
+This is a meeting that happens at the start of every day where we each take turns saying what we have done, what we are going to do that day and if something/someone is blocking us from something. We probably won't do this daily but should aim for at least twice a week
 
 ### Demo
-Go through each of the stories completed during the sprint and show what was completed to the group. Find these in the milestone tab. If all issues are done, then close the milestone after 
+Go through each of the stories completed during the sprint and show what was completed to the group. Find these in the milestone tab. If all issues are done, then close the milestone after. This is done at the end of every sprint 
 
 ### Backlog refinement 
 We go through the tasks in the backlog and add notes and descriptions, we can also add new issues and order the backlog in priority. This is done at the end of a sprint. 
