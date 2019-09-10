@@ -28,17 +28,26 @@ A user can be any stakeholder related to our project: So, they could be a develo
 
 ### Themes (_Labels_)
 A theme describes what the user story falls under. Each user story will have a theme attached to it. 
-* DEV: These are stories related to developers
-* ANI: These are stories related to animators 
-* MOD: These are stories related to modellers 
+* DEV: These are stories related to development
+* ANI: These are stories related to animation 
+* MOD: These are stories related to modelling  
+* RIG: These are stories related to rigging
+* TEX: These are stories related to textures
+* TST: These are stories related to testing 
+* LHT: These are stories related to lighting
+* STR: These are stories related to the story 
+* BUG: These are bugs logged during testing 
 
 ### Description
 Added to each story
 
-**Acceptance Criteria**
-Each theme has its own acceptance criteria to follow, copy and paste it into the description
-* DEV: 1. Push the build on your own branch. 2. Create a pull request 3. Review 4. Push into master 5. Document 6. Add note to story on what was done for demo
-* ANI: 1. Create the animation in Maya 2. Create a gif of the animation 3. Review 4. Push to master 5. Document 6. Add gif to story for demo
+**Definition of Done (DoD)**
+There is a general checklist to follow to make sure the task is done. 
+1. Complete story 
+2. Review
+3. Merge branch to master
+4. Add work to scene/level
+5. Add test cases to test story if necessary 
 
 **Notes**
 Any notes on the story. Ex. Notes made during backlog refinement, how to find the feature, demo notes. 
@@ -127,6 +136,8 @@ We can either use these wikis for documentation or a google doc and link it here
 # File Structure 
 The main Unity project folder is called "Station 6". Only finished work can be moved into the project.
 The work in progress files go in the relevant folder under "Work in Progress"
+
+# GitHub Process 
 
 # Communication
 Discord link here? Or Slack?
