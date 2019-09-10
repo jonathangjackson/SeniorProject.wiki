@@ -138,6 +138,17 @@ The main Unity project folder is called "Station 6". Only finished work can be m
 The work in progress files go in the relevant folder under "Work in Progress"
 
 # GitHub Process 
+1. To start working on the Git Repo clone the project 
+  a. git clone https://github.com/jonathangjackson/SeniorProject.git
+2. If you aren't working in the master branch then create a new branch
+  a. git pull
+  b. git checkout -b _firstNameWIP_
+    i. ex. git checkout -b jonathanWIP
+3. To push changes 
+  a. git add --all
+  b. git commit -m "Message" 
+  c. git push
+4. Once done working 
 
 # Communication
 Discord link here? Or Slack?
